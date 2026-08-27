@@ -1,0 +1,96 @@
+# ============================================
+# Lead Hunter — Safe Deploy to VPS
+# Triggers on push to main. Uses SSH key and restarts only the intended PM2 app.
+# Required secrets: VPS_HOST, VPS_USER, VPS_SSH_KEY, VPS_PORT(optional)
+# ============================================
+
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  deploy:
+    name: Deploy source app to VPS
+    runs-on: ubuntu-latest
+    env:
+      APP_DIR: /opt/leadhunter
+      PM2_APP: leadhunter-server
+      HEALTH_URL: http://localhost:3456/api/health
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install and build backend
+        run: |
+          npm ci
+          npm run build
+          npm audit --audit-level=moderate
+
+      - name: Install and build frontend
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run build
+          npm audit --audit-level=moderate
+
+      - name: Package release
+        run: |
+          tar -czf leadhunter.tar.gz \
+            --exclude='node_modules' \
+            --exclude='frontend/node_modules' \
+            --exclude='.git' \
+            --exclude='data' \
+            --exclude='.env' \
+            --exclude='frontend/.env*' \
+            --exclude='config/settings.json' \
+            --exclude='*.tar.gz' \
+            .
+
+      - name: Upload release
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          port: ${{ secrets.VPS_PORT || 22 }}
+          source: leadhunter.tar.gz
+          target: /tmp/
+
+      - name: Extract and restart intended app
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          port: ${{ secrets.VPS_PORT || 22 }}
+          script: |
+            set -euo pipefail
+            APP_DIR="${{ env.APP_DIR }}"
+            PM2_APP="${{ env.PM2_APP }}"
+            HEALTH_URL="${{ env.HEALTH_URL }}"
+            TS=$(date +%Y%m%d-%H%M%S)
+            NEW="${APP_DIR}.new-${TS}"
+            BACKUP="${APP_DIR}.backup-${TS}"
+            mkdir -p "$NEW"
+            tar -xzf /tmp/leadhunter.tar.gz -C "$NEW"
+            if [ -d "$APP_DIR" ]; then
+              cp -a "$APP_DIR/.env" "$NEW/.env" 2>/dev/null || true
+              mkdir -p "$NEW/config"
+              cp -a "$APP_DIR/config/settings.json" "$NEW/config/settings.json" 2>/dev/null || true
+              mv "$APP_DIR" "$BACKUP"
+            fi
+            mv "$NEW" "$APP_DIR"
+            cd "$APP_DIR"
+            npm ci --omit=dev
+            pm2 restart "$PM2_APP" --update-env || pm2 start dist/server.js --name "$PM2_APP" --update-env
+            pm2 save
+            sleep 3
+            curl -f "$HEALTH_URL"

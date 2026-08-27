@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://leadsfinder.vn/sitemap.xml
+Sitemap: https://leadsfinder.vn/sitemap-llm.xml
+LLMS: https://leadsfinder.vn/llms.txt
+LLMS-Full: https://leadsfinder.vn/llms-full.txt
+AI-Guidance: https://leadsfinder.vn/.well-known/ai.txt

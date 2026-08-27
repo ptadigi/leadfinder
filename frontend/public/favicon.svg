@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="LeadsFinder">
+  <defs>
+    <linearGradient id="g" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff3b30"/>
+      <stop offset="1" stop-color="#b91c1c"/>
+    </linearGradient>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#111827" flood-opacity=".25"/>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="#111827"/>
+  <path d="M32 8c-10 0-18 7.8-18 17.5 0 12.6 18 30.5 18 30.5s18-17.9 18-30.5C50 15.8 42 8 32 8Z" fill="url(#g)" filter="url(#s)"/>
+  <circle cx="32" cy="25.5" r="7.2" fill="#fff"/>
+  <path d="M22 43h20" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".92"/>
+  <path d="M24 43h16" stroke="#ff3b30" stroke-width="2" stroke-linecap="round"/>
+</svg>

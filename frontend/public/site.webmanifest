@@ -1,0 +1,19 @@
+{
+  "name": "LeadsFinder",
+  "short_name": "LeadsFinder",
+  "description": "Phần mềm quét Google Maps tìm khách hàng cho sales.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#dc2626",
+  "lang": "vi-VN",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

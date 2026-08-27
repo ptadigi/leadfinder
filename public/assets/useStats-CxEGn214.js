@@ -1,0 +1,1 @@
+import{t as e}from"./useQuery-CJWTLPM0.js";import{t}from"./client-1TaMyV9y.js";async function n(){return t.get(`/stats`)}async function r(e=`30d`){return t.get(`/analytics/overview?range=${e}`)}function i(){return e({queryKey:[`stats`],queryFn:n,staleTime:3e4})}export{r as n,i as t};

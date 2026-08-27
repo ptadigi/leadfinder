@@ -1,0 +1,68 @@
+{
+  "name": "leadfinder",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "scrape": "ts-node src/index.ts scrape",
+    "export": "ts-node src/index.ts export",
+    "sync": "ts-node src/index.ts sync",
+    "stats": "ts-node src/index.ts stats",
+    "dev": "ts-node src/server.ts",
+    "worker": "ts-node src/worker/worker.ts",
+    "dashboard": "ts-node src/server.ts",
+    "start": "pm2 start ecosystem.config.js",
+    "runtime:start": "ts-node scripts/runtime-control.ts start",
+    "runtime:restart": "ts-node scripts/runtime-control.ts restart",
+    "runtime:status": "ts-node scripts/runtime-control.ts status",
+    "runtime:logs": "ts-node scripts/runtime-control.ts logs",
+    "runtime:check": "ts-node scripts/check-runtime.ts",
+    "repair:jobs": "ts-node scripts/repair-job-states.ts",
+    "repair:jobs:apply": "ts-node scripts/repair-job-states.ts --apply",
+    "stop": "pm2 stop all",
+    "prepare": "husky"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.98.0",
+    "axios": "^1.13.6",
+    "better-sqlite3": "^12.6.2",
+    "commander": "^14.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "exceljs": "^4.4.0",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.3.1",
+    "pg": "^8.19.0",
+    "playwright": "^1.58.2",
+    "sepay-pg-node": "^1.0.0",
+    "winston": "^3.19.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.5.0",
+    "@types/pg": "^8.18.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  },
+  "lint-staged": {
+    "src/**/*.ts": [
+      "npx tsc --noEmit --pretty"
+    ],
+    "frontend/src/**/*.{ts,tsx}": [
+      "npx eslint --max-warnings=0"
+    ]
+  }
+}

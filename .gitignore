@@ -1,0 +1,71 @@
+node_modules/
+dist/
+
+# Environment files. Never commit real credentials.
+.env
+.env.local
+.env.*.local
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/.env.production*
+
+# Data and generated exports.
+data/
+data/leads.db*
+data/exports/
+
+# Logs.
+*.log
+leadfinder.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime config with secrets.
+config/settings.json
+proxies.txt
+
+# Debug and local test artifacts.
+*.png
+*.html
+maps_dom.html
+test_maps.js
+test-platform.ts
+
+# Archives.
+*.tar.gz
+*.zip
+
+# AI and local assistant tooling.
+.agent/
+.agents/
+.gemini/
+.claude/
+.continue/
+.kiro/
+.trae/
+.understand-anything/
+AGENTS.md
+skills/
+skills-lock.json
+
+# TypeScript incremental build cache.
+tsconfig.tsbuildinfo
+
+# Frontend dependencies/build output.
+frontend/node_modules/
+frontend/dist/
+
+# Supabase local temp files.
+supabase/.temp/
+
+# --- Personal ops scripts & infra (excluded from public repo) ---
+deploy.sh
+ssh-test.sh
+tmp-check-prod.sh
+check-prod-worker.sh
+wsl-*.sh
+*.tmp
+# Internal planning & security audit (not for public repo)
+plans/

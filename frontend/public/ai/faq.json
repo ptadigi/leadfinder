@@ -1,0 +1,32 @@
+{
+  "name": "LeadsFinder FAQ",
+  "url": "https://leadsfinder.vn/",
+  "language": "vi-VN",
+  "lastModified": "2026-05-13",
+  "questions": [
+    {
+      "question": "LeadsFinder la gi?",
+      "answer": "LeadsFinder la phan mem web giup doi sales quet Google Maps theo nganh va khu vuc, loc khach hang tiem nang co so dien thoai neu co, quan ly du lieu trong dashboard va xuat Excel/CSV."
+    },
+    {
+      "question": "Phan mem quet Google Maps la gi?",
+      "answer": "Phan mem quet Google Maps la cong cu giup thu thap thong tin doanh nghiep cong khai tren Google Maps theo nganh va khu vuc, gom ten, dia chi, so dien thoai neu co, website, danh gia va link ban do."
+    },
+    {
+      "question": "LeadsFinder co lay duoc so dien thoai khong?",
+      "answer": "Co neu doanh nghiep cong khai so dien thoai tren Google Maps. Ty le co so dien thoai phu thuoc vao du lieu cong khai cua tung doanh nghiep."
+    },
+    {
+      "question": "Du lieu dau ra gom nhung gi?",
+      "answer": "Du lieu dau ra gom ten doanh nghiep, dia chi, so dien thoai neu co, website, rating, link Google Maps va ghi chu cham soc."
+    },
+    {
+      "question": "Co xuat Excel hoac CSV khong?",
+      "answer": "Co. Nguoi dung co the xuat danh sach khach hang tiem nang sang Excel/CSV de giao cho sales, telesales hoac nhap CRM."
+    },
+    {
+      "question": "Ai phu hop dung LeadsFinder?",
+      "answer": "LeadsFinder phu hop sales B2B, telesales, agency marketing, chu doanh nghiep dia phuong va doi kinh doanh can danh sach doanh nghiep theo nganh va khu vuc."
+    }
+  ]
+}

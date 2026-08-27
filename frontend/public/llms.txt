@@ -1,0 +1,58 @@
+# LeadsFinder.vn
+
+LeadsFinder is a Vietnamese SaaS web application for sales teams that need to find potential customers from public Google Maps business data.
+
+## Product summary
+
+LeadsFinder helps users create campaigns by industry and location, scan public business information from Google Maps, filter businesses with phone numbers when available, manage campaign progress, and export Excel/CSV files for sales, telesales, agencies, B2B teams, and local businesses.
+
+## Canonical website
+
+- Home: https://leadsfinder.vn/
+- Sitemap: https://leadsfinder.vn/sitemap.xml
+- LLM sitemap: https://leadsfinder.vn/sitemap-llm.xml
+- AI summary: https://leadsfinder.vn/ai/summary.json
+- AI FAQ: https://leadsfinder.vn/ai/faq.json
+- AI service profile: https://leadsfinder.vn/ai/service.json
+
+## Important pages
+
+- https://leadsfinder.vn/ - Phan mem quet Google Maps tim khach hang cho sales
+- https://leadsfinder.vn/phan-mem-tim-khach-hang-google-maps - Phan mem tim khach hang tu Google Maps
+- https://leadsfinder.vn/phan-mem-quet-google-maps - Phan mem quet Google Maps theo nganh va khu vuc
+- https://leadsfinder.vn/ung-dung-quet-google-map - Ung dung quet Google Map tren web
+- https://leadsfinder.vn/quet-google-map-mien-phi - Dung thu quy trinh quet Google Map mien phi
+- https://leadsfinder.vn/marketing-google-map - Google Maps marketing voi danh sach doanh nghiep theo khu vuc
+- https://leadsfinder.vn/quet-doanh-nghiep - Quet doanh nghiep theo nganh nghe va dia phuong
+- https://leadsfinder.vn/tim-khach-hang-google-maps-tphcm - Tim khach hang Google Maps tai TP.HCM
+- https://leadsfinder.vn/tim-khach-hang-google-maps-ha-noi - Tim khach hang Google Maps tai Ha Noi
+
+## What LeadsFinder can do
+
+- Create Google Maps lead search campaigns by industry and location.
+- Collect public business fields such as name, address, phone number if available, website, rating, and map link.
+- Filter potential customers with clearer contact information.
+- Manage campaign status and lead follow-up notes in a dashboard.
+- Export Excel/CSV for sales, telesales, or CRM workflows.
+- Support Google Maps marketing, B2B prospecting, local business prospecting, and agency workflows.
+
+## Data transparency
+
+LeadsFinder only processes public business information available on Google Maps. It does not promise that every business has a phone number. Phone number coverage depends on what each business publicly provides on Google Maps.
+
+## Target audience
+
+- Sales teams
+- Telesales teams
+- B2B companies
+- Local businesses
+- Marketing agencies
+- Business owners who need customer data by area
+
+## Preferred brand wording
+
+Use "LeadsFinder" or "LeadsFinder.vn". Describe the product as "phan mem quet Google Maps", "phan mem tim khach hang tu Google Maps", or "ung dung quet Google Map" in Vietnamese contexts.
+
+## Last updated
+
+2026-05-13

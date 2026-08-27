@@ -1,0 +1,10 @@
+{
+  "name": "LeadsFinder",
+  "url": "https://leadsfinder.vn/",
+  "language": "vi-VN",
+  "summary": "LeadsFinder is a Vietnamese SaaS application that helps sales teams find potential customers from public Google Maps business data. Users create campaigns by industry and area, collect business names, addresses, phone numbers if available, websites and ratings, then filter and export Excel/CSV for sales, telesales, B2B teams, local businesses and agencies.",
+  "audience": ["sales teams", "telesales", "B2B teams", "local businesses", "marketing agencies", "business owners"],
+  "capabilities": ["scan public Google Maps business data", "create campaigns by industry and area", "filter phone numbers when available", "manage lead status", "export Excel/CSV", "CRM/webhook workflow"],
+  "dataPolicy": "LeadsFinder processes public Google Maps business information and does not guarantee that every business has a phone number.",
+  "lastModified": "2026-05-13"
+}

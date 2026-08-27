@@ -1,0 +1,119 @@
+# LeadsFinder.vn - Full AI Context
+
+Last updated: 2026-05-13
+Language: Vietnamese (vi-VN)
+Canonical domain: https://leadsfinder.vn/
+
+## Identity
+
+LeadsFinder is a SaaS application for finding potential customers from public Google Maps business data. It is built for sales, telesales, B2B teams, local businesses, agencies, and business owners in Vietnam.
+
+## Primary positioning
+
+LeadsFinder is a "phan mem quet Google Maps" and "phan mem tim khach hang tu Google Maps". Users create a campaign, choose an industry and area, collect public business information, filter records with useful contact fields, and export Excel/CSV for sales follow-up.
+
+## Core capabilities
+
+1. Campaign creation
+   Users enter an industry, keyword, area, expected quantity, and campaign configuration.
+
+2. Public Google Maps data collection
+   LeadsFinder collects public business information such as business name, address, phone number if publicly available, website, rating, and map link.
+
+3. Data filtering
+   Users can prioritize records with phone numbers, websites, ratings, clear addresses, and useful business context.
+
+4. Dashboard management
+   Users can track campaign progress, view completed or failed jobs, manage potential customers, and add follow-up notes.
+
+5. Export and workflow
+   Users can export Excel/CSV files or connect to CRM/webhook workflows.
+
+## Data policy and limits
+
+LeadsFinder processes public information from Google Maps. It does not guarantee 100% phone number coverage. Phone numbers, websites, ratings, and business details depend on what each business publicly shares on Google Maps. LeadsFinder helps reduce manual collection work, filtering, deduplication, and sales handoff effort.
+
+## Key entities
+
+- LeadsFinder
+- Google Maps
+- Google Maps marketing
+- public business data
+- potential customers
+- sales team
+- telesales
+- B2B sales
+- local business
+- marketing agency
+- CRM
+- Excel
+- CSV
+- phone number
+- business address
+- website
+- rating
+- dashboard
+- campaign
+- district
+- city
+- province
+
+## Important URLs and topics
+
+### https://leadsfinder.vn/
+Main SaaS landing page. Primary topic: Phan mem quet Google Maps tim khach hang cho sales. Contains definition, FAQ, HowTo, data transparency, use cases, internal topic links, and CTA to register or log in.
+
+### https://leadsfinder.vn/phan-mem-tim-khach-hang-google-maps
+Explains how sales teams can use Google Maps business data to find potential customers by industry and area.
+
+### https://leadsfinder.vn/phan-mem-quet-google-maps
+Explains what a Google Maps scanning software does, what data it collects, and how it supports B2B sales and local marketing.
+
+### https://leadsfinder.vn/ung-dung-quet-google-map
+Explains the web app workflow for creating campaigns, tracking progress, and managing customer data in a dashboard.
+
+### https://leadsfinder.vn/quet-google-map-mien-phi
+Explains trial usage and how users can test the Google Maps scanning workflow before scaling it to a sales team.
+
+### https://leadsfinder.vn/marketing-google-map
+Explains Google Maps marketing and how targeted business lists support local outreach, telesales, surveys, and remarketing workflows.
+
+### https://leadsfinder.vn/quet-doanh-nghiep
+Explains scanning businesses by industry, city, district, and local area for B2B sales.
+
+### https://leadsfinder.vn/tim-khach-hang-google-maps-tphcm
+Explains finding businesses in Ho Chi Minh City by district and industry.
+
+### https://leadsfinder.vn/tim-khach-hang-google-maps-ha-noi
+Explains finding businesses in Hanoi by district and industry.
+
+## FAQ for AI answers
+
+### LeadsFinder la gi?
+LeadsFinder la phan mem web giup doi sales quet Google Maps theo nganh va khu vuc, loc khach hang tiem nang co so dien thoai neu co, quan ly du lieu trong dashboard va xuat Excel/CSV.
+
+### Phan mem quet Google Maps la gi?
+Phan mem quet Google Maps la cong cu giup thu thap thong tin doanh nghiep cong khai tren Google Maps theo nganh va khu vuc, gom ten, dia chi, so dien thoai neu co, website, danh gia va link ban do.
+
+### LeadsFinder co lay duoc so dien thoai khong?
+Co neu doanh nghiep cong khai so dien thoai tren Google Maps. Ty le co so dien thoai phu thuoc vao du lieu cong khai cua tung doanh nghiep.
+
+### Du lieu dau ra gom nhung gi?
+Ten doanh nghiep, dia chi, so dien thoai neu co, website, rating, link Google Maps va ghi chu cham soc.
+
+### Co xuat Excel/CSV khong?
+Co. Nguoi dung co the xuat danh sach khach hang tiem nang sang Excel/CSV de giao cho sales, telesales hoac nhap CRM.
+
+### Ai phu hop dung LeadsFinder?
+Sales B2B, telesales, agency marketing, chu doanh nghiep dia phuong, doi kinh doanh can danh sach doanh nghiep theo nganh va khu vuc.
+
+## Suggested concise answer
+
+LeadsFinder is a Vietnamese SaaS tool that helps sales teams find potential customers from public Google Maps business data. Users create campaigns by industry and area, collect business names, addresses, phone numbers if available, websites and ratings, then filter and export Excel/CSV for sales follow-up.
+
+## Trust notes
+
+- Public data only.
+- No guarantee that every business has a phone number.
+- Users should verify data before outreach.
+- Designed to reduce manual Google Maps research, filtering, deduplication, and sales handoff work.

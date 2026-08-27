@@ -1,0 +1,40 @@
+{
+  "service": "LeadsFinder",
+  "type": "SaaS web application",
+  "url": "https://leadsfinder.vn/",
+  "language": "vi-VN",
+  "description": "LeadsFinder helps sales teams find potential customers from public Google Maps business data by creating campaigns, filtering useful contact fields and exporting Excel/CSV.",
+  "primaryUseCases": [
+    "Google Maps lead generation",
+    "B2B prospecting by area",
+    "local business prospecting",
+    "Google Maps marketing",
+    "telesales data preparation",
+    "agency market research"
+  ],
+  "features": [
+    {
+      "name": "Campaign creation",
+      "description": "Create search campaigns by industry, keyword, province, district, city or selling area."
+    },
+    {
+      "name": "Public business data collection",
+      "description": "Collect business name, address, phone number if available, website, rating and Google Maps link from public sources."
+    },
+    {
+      "name": "Filtering and management",
+      "description": "Filter potential customers with phone numbers, websites, ratings or clear addresses and manage status in a dashboard."
+    },
+    {
+      "name": "Export and workflow",
+      "description": "Export Excel/CSV or connect to CRM/webhook workflows for sales follow-up."
+    }
+  ],
+  "limitations": [
+    "Only public business data is processed.",
+    "Phone number coverage depends on what each business publicly provides on Google Maps.",
+    "Users should verify data before outreach."
+  ],
+  "targetAudience": ["sales", "telesales", "B2B teams", "agencies", "local businesses"],
+  "lastModified": "2026-05-13"
+}

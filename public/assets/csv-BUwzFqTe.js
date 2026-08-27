@@ -1,0 +1,2 @@
+var e=[`=`,`+`,`-`,`@`,`	`,`\r`],t=/^-?\d+(\.\d+)?$/;function n(n){if(n==null)return``;let r=String(n);return!t.test(r)&&e.some(e=>r.startsWith(e))&&(r=`'${r}`),/[",\n\r]/.test(r)?`"${r.replace(/"/g,`""`)}"`:r}function r(e){return e.map(n).join(`,`)}function i(e){return e.map(r).join(`\r
+`)}export{i as t};

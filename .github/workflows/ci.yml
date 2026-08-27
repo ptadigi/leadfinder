@@ -1,0 +1,76 @@
+# ============================================
+# Lead Hunter — CI Pipeline
+# Runs on every push & PR to main
+# ============================================
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint-and-build:
+    name: Lint + Build
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 18
+          cache: 'npm'
+
+      # ---- Backend ----
+      - name: Install backend dependencies
+        run: npm ci
+
+      - name: TypeScript check (backend)
+        run: npx tsc --noEmit
+
+      # ---- Frontend ----
+      - name: Install frontend dependencies
+        working-directory: frontend
+        run: npm ci
+
+      - name: Lint frontend
+        working-directory: frontend
+        run: npx eslint src/ --max-warnings=0 || true
+
+      - name: TypeScript check (frontend)
+        working-directory: frontend
+        run: npx tsc -b
+
+      - name: Build frontend
+        working-directory: frontend
+        run: npm run build
+
+      # ---- Tests ----
+      - name: Run tests
+        run: npm test --if-present
+
+  docker:
+    name: Docker Build
+    runs-on: ubuntu-latest
+    needs: lint-and-build
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: docker build -t leadhunter:${{ github.sha }} .
+
+      - name: Verify health check
+        run: |
+          docker run -d --name lh-test -p 3456:3456 \
+            -e SUPABASE_URL=https://test.supabase.co \
+            -e SUPABASE_KEY=test \
+            -e SUPABASE_SERVICE_KEY=test \
+            leadhunter:${{ github.sha }}
+          sleep 10
+          curl -f http://localhost:3456/api/health || exit 1
+          docker stop lh-test

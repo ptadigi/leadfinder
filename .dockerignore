@@ -1,0 +1,17 @@
+node_modules
+.git
+.env
+.env.local
+data/
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.tar.gz
+.agent
+.gemini
+.claude
+frontend/node_modules
+dist/
+*.png
+*.map
